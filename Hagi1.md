@@ -1,0 +1,1 @@
+![Hagi](https://ro.wikipedia.org/wiki/Gheorghe_Hagi)
